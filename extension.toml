@@ -1,0 +1,7 @@
+id = "nebruma"
+name = "Nebruma"
+version = "0.1.0"
+schema_version = 1
+authors = ["Denis Ciccale"]
+description = "A dark, vibrant space colour scheme. One palette, every editor and terminal."
+repository = "https://github.com/nebruma/zed"
