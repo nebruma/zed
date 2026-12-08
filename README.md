@@ -4,7 +4,7 @@
 
 # Nebruma for Zed
 
-A dark, vibrant space colour scheme for [Zed](https://zed.dev), generated from [`@nebruma/palette`](../palette). Covers the full editor UI, syntax highlighting, 16 terminal ANSI colours and 8 multiplayer cursor accents.
+A dark, vibrant space colour scheme for [Zed](https://zed.dev), generated from [`@nebruma/palette`](https://github.com/nebruma/palette). Covers the full editor UI, syntax highlighting, 16 terminal ANSI colours and 8 multiplayer cursor accents.
 
 | Flavour | Appearance | Theme family |
 | --- | --- | --- |
