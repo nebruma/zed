@@ -17,13 +17,14 @@ A dark, vibrant space colour scheme for [Zed](https://zed.dev), generated from [
 
 Open **Extensions** (`Cmd+Shift+X`), search for **Nebruma**, click **Install**, then switch theme with **Theme Selector: Toggle** (`Cmd+K Cmd+T`).
 
-### Manual local install
+### Manual install
 
-Copy `themes/nebruma.json` into Zed's user themes folder:
+Clone this repository and copy `themes/nebruma.json` into Zed's user themes folder:
 
 ```sh
+git clone https://github.com/nebruma/zed nebruma-zed
 mkdir -p ~/.config/zed/themes
-cp ~/git/nebruma/zed/themes/nebruma.json ~/.config/zed/themes/nebruma.json
+cp nebruma-zed/themes/nebruma.json ~/.config/zed/themes/nebruma.json
 ```
 
 Then configure `~/.config/zed/settings.json`:
