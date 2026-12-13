@@ -13,12 +13,6 @@ A dark, vibrant space colour scheme for [Zed](https://zed.dev), generated from [
 
 ## Install
 
-### From Zed Extensions
-
-Open **Extensions** (`Cmd+Shift+X`), search for **Nebruma**, click **Install**, then switch theme with **Theme Selector: Toggle** (`Cmd+K Cmd+T`).
-
-### Manual install
-
 Clone this repository and copy `themes/nebruma.json` into Zed's user themes folder:
 
 ```sh
